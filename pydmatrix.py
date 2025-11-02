@@ -5,6 +5,8 @@ import sys
 import time
 import os
 from PIL import Image
+import utils.transport
+import utils.session
 ####################################################################################################
 
 def readingDecode():  
